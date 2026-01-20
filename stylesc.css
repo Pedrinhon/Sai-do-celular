@@ -1,0 +1,82 @@
+body {
+    font-family: Arial, sans-serif;
+    font-size: 19px;
+    background-color: #5988FF;
+    color: #FFFFFF;
+}
+/*COR COLORIDA E CABEÇALHO 1 */
+@keyframes color-change {
+  0%   { color: rgb(255, 0, 0); }
+  15%  { color: rgb(255, 136, 0); }
+  30% { color: rgb(251, 255, 0); }
+  45% { color: rgb(94, 255, 0); }
+  60% { color: rgb(247, 0, 255); }
+  80% { color: rgb(255, 0, 64); }
+  100% { color: rgb(255, 0, 0); }
+}
+
+h1{
+    animation: color-change 5s infinite;
+    color: #FD98FB; 
+    font-size: 24px;
+    font-family: Georgia, serif;
+}
+/*FIM DO CABEÇALHO 1 */
+
+
+/*TEXTO 1 */
+p {
+    color: #ffffff;
+    font-size: 19px;
+    font-family: Inter, serif;
+}
+
+/*FIM DO TEXTO 1 */
+
+/*TEXTO 2 */
+h2 {
+    color: #ffffff;
+    font-size: 19px;
+    font-family: Inter, serif;
+}
+/*FIM DO TEXTO 2 */
+
+/*TEXTO 3 */
+h3 {
+    color: #ffffff;
+    font-size: 19px;
+    font-family: Inter, serif;
+}
+/*FIM DO TEXTO 3 */
+
+/*CABEÇALHO 2 */
+@keyframes color-change {
+  0%   { color: rgb(255, 0, 0); }
+  15%  { color: rgb(255, 136, 0); }
+  30% { color: rgb(251, 255, 0); }
+  45% { color: rgb(94, 255, 0); }
+  60% { color: rgb(247, 0, 255); }
+  80% { color: rgb(255, 0, 64); }
+  100% { color: rgb(255, 0, 0); }
+}
+h4 {
+    animation: color-change 5s infinite;
+    color: #FD98FB;
+    font-size: 24px;
+    font-family: Georgia, serif;
+}
+/*FIM DO CABEÇALHO 2*/
+
+
+/* 🔧 Estilo para imagens lado a lado */
+.imagens {
+    display: flex;
+    justify-content: center; /* centraliza no meio da página */
+    gap: 20px;               /* espaço entre as imagens */
+    margin-top: 20px;
+}
+
+.imagens img {
+    width: 300px;            /* tamanho fixo (ajuste conforme necessário) */
+    border-radius: 8px;      /* bordas arredondadas (opcional) */
+}
